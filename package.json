@@ -1,0 +1,12 @@
+{
+	"name": "games",
+	"version": "1.0.0",
+	"description": "",
+	"main": "index.js",
+	"scripts": {
+		"dev": "npx @tailwindcss/cli -i ./style.css -o ./output.css --watch"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC"
+}

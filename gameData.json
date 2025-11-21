@@ -1,0 +1,15 @@
+[
+	{ "title": "Assassin's Creed: Neo-Tokyo", "imageUrl": "./img/ac.jpg", "year": "2026" },
+	{ "title": "Ghost of Tsushima: Neo-Kyoto", "imageUrl": "./img/ghost.png", "year": "2027" },
+	{ "title": "Days Gone 2", "imageUrl": "./img/dg.png", "year": "2032" },
+	{ "title": "Spiderman: Far From Nara", "imageUrl": "./img/spiderman.png", "year": "2028" },
+	{ "title": "Forza Horizon 8", "imageUrl": "./img/forza.png", "year": "2031" },
+	{ "title": "Grand Theft Auto VII", "imageUrl": "./img/gta.png", "year": "2032" },
+	{ "title": "EA Sports FC 34", "imageUrl": "./img/fifa.jpg", "year": "2033" },
+	{ "title": "Hitman 5", "imageUrl": "./img/hitman.png", "year": "2029" },
+	{ "title": "Red Dead Redemption 4", "imageUrl": "./img/rdr.png", "year": "2035" },
+	{ "title": "Half-Life 3", "imageUrl": "./img/hl.jpg", "year": "2077" },
+	{ "title": "Last Survivor: Final Resort", "imageUrl": "./img/last.png", "year": "2030" },
+	{ "title": "God of War X", "imageUrl": "./img/gow.png", "year": "2031" },
+	{ "title": "UFC 7", "imageUrl": "./img/ufc.jpg", "year": "2036" }
+]
